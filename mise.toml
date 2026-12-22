@@ -1,6 +1,6 @@
 [tools]
 ansible = { version = "15.1.0", with = ["passlib"] }
-fnox = "1.53.0"
+fnox = "1.54.0"
 pipx = "1.21.8"
 
 [tasks."build-firmware:gate-xvx-cz"]
